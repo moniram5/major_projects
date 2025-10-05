@@ -1,0 +1,29 @@
+State,Soil_Type,Nitrogen (kg/ha),Phosphorus (kg/ha),Potassium (kg/ha),pH
+Andhra Pradesh,Red,80,18,70,6.5
+Arunachal Pradesh,Alluvial,140,28,110,6.6
+Assam,Alluvial,150,30,120,6.5
+Bihar,Alluvial,130,26,105,6.7
+Chhattisgarh,Red,90,20,80,6.6
+Goa,Laterite,70,15,60,6.4
+Gujarat,Black,100,22,90,7.0
+Haryana,Loamy,120,25,100,7.0
+Himachal Pradesh,Sandy,60,15,55,6.3
+Jharkhand,Red,85,20,75,6.6
+Karnataka,Red,80,18,70,6.6
+Kerala,Laterite,75,17,65,5.8
+Madhya Pradesh,Black,85,20,75,6.8
+Maharashtra,Black,90,20,80,6.8
+Manipur,Alluvial,120,25,100,6.5
+Meghalaya,Alluvial,130,27,110,6.4
+Mizoram,Sandy,60,15,55,5.9
+Nagaland,Red,80,18,70,6.4
+Odisha,Red,85,20,75,6.5
+Punjab,Loamy,120,25,100,7.0
+Rajasthan,Sandy,50,12,55,7.2
+Sikkim,Alluvial,140,28,110,6.6
+Tamil Nadu,Sandy,60,15,60,6.4
+Telangana,Red,80,18,70,6.5
+Tripura,Alluvial,130,26,105,6.5
+Uttar Pradesh,Alluvial,140,28,110,6.9
+Uttarakhand,Loamy,110,22,95,6.5
+West Bengal,Alluvial,125,24,100,6.6
