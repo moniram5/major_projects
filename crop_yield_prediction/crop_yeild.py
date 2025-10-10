@@ -23,7 +23,7 @@ print(df.info())
 print(df.describe())
 print(df.isnull().sum())
 
-# Soil dataset (must contain: State, Soil_Type, Nitrogen, Phosphorus, Potassium, pH)
+# Soil dataset (State, Soil_Type, Nitrogen, Phosphorus, Potassium, pH)
 soil_df = pd.read_csv('soil_data_india.csv')
 print(soil_df.head())
 print(soil_df.isnull().sum())
